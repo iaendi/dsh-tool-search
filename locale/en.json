@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tool Search (deferred disclosure prototype)",
+    "description": "Threshold-gated tool visibility with a static tool-name catalog and BM25 tool_search; revealed tools become callable on the next turn."
+  }
+}

@@ -1,0 +1,8 @@
+# dsh-tool-search bundle patch (prototype; not installed by the repository).
+# Row name matches package.json name so the Loader can resolve the package.
+# All tunables have schema defaults in index.js; override per id in a test profile's
+# cordis.patch.yml only after explicit user authorization.
+- insert:
+    - id: dsh-tool-search
+      name: dsh-tool-search
+      config: {}

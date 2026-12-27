@@ -1,0 +1,35 @@
+{
+  "name": "dsh-tool-search",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deferred tool disclosure for DeepSeek Harness: threshold-gated tool mask, BM25 tool_search with a static names-only catalog, monotonic next-turn reveal.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2 || ^0.4.0-rc.1"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": "^0.3.0-rc.2 || ^0.4.0-rc.1",
+    "@deepseek-ai/dsh-tools": "^0.3.0-rc.2 || ^0.4.0-rc.1",
+    "@deepseek-ai/schemastery": "^3.20.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/search.test.mjs tests/threshold.test.mjs"
+  }
+}
